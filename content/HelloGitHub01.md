@@ -87,10 +87,10 @@
 
 14、[intermediatePython](https://hellogithub.com/periodical/statistics/click?target=https://github.com/yasoob/intermediatePython)：《Intermediate Python》Python 进阶。这是本很薄的 Python 入门级书籍，每篇内容花个五分钟就能看完、看懂、有收获的那种。
 
-15、[linuxtools_rst](https://hellogithub.com/periodical/statistics/click?target=https://github.com/me115/linuxtools_rst)：《Linux 工具快速教程》，[在线阅读](http://linuxtools-rst.readthedocs.io/zh_CN/latest/)
+15、[linuxtools_rst](https://hellogithub.com/periodical/statistics/click?target=https://github.com/me115/linuxtools_rst)：《Linux 工具快速教程》，[在线阅读](https://linuxtools-rst.readthedocs.io/zh_CN/latest/)
 
 
-16、[python3-cookbook](https://hellogithub.com/periodical/statistics/click?target=https://github.com/yidao620c/python3-cookbook)：《Python Cookbook 3rd 中文版》，[在线阅读](http://python3-cookbook.readthedocs.org/zh_CN/latest/)
+16、[python3-cookbook](https://hellogithub.com/periodical/statistics/click?target=https://github.com/yidao620c/python3-cookbook)：《Python Cookbook 3rd 中文版》，[在线阅读](https://python3-cookbook.readthedocs.org/zh_CN/latest/)
 
 
 17、[the_new_world_linux](https://hellogithub.com/periodical/statistics/click?target=https://github.com/yangyangwithgnu/the_new_world_linux)：《Linux 下的惬意生活》，[在线阅读](https://github.com/yangyangwithgnu/the_new_world_linux#目录)
