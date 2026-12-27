@@ -27,7 +27,7 @@
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img/master/hellogithub/01/3124402.png' style="max-width:80%; max-height=80%;"></img></p>
 
 ### JavaScript 项目
-2、[activate-power-mode](https://hellogithub.com/periodical/statistics/click?target=https://github.com/disjukr/activate-power-mode)：爆炸输入效果，[在线演示](http://0xabcdef.com/activate-power-mode/)
+2、[activate-power-mode](https://hellogithub.com/periodical/statistics/click?target=https://github.com/disjukr/activate-power-mode)：爆炸输入效果，[在线演示](https://disjukr.github.io/activate-power-mode/)
 
 
 
