@@ -22,21 +22,21 @@ logging.basicConfig(
     format='%(name)s %(asctime)s %(filename)s[line:%(lineno)d] %(levelname)s %(message)s'
 )
 logger = logging.getLogger('Bot')  # 设置log名称
-# github帐号
+# github帐号，从环境变量读取，避免在代码中硬编码明文凭据
 ACCOUNT = {
-    'username': '',
-    'password': ''
+    'username': os.environ.get('GITHUB_BOT_USERNAME', ''),
+    'password': os.environ.get('GITHUB_BOT_PASSWORD', '')
 }
 
 API = {
     'events': 'https://api.github.com/users/{username}/received_events'.format(username=ACCOUNT['username'])
 }
 
-# 发送邮件，邮箱的信息
+# 发送邮件，邮箱的信息，从环境变量读取，避免在代码中硬编码明文凭据
 MAIL = {
-    'mail': '',  # 发送邮件的邮箱地址
-    'username': '',
-    'password': '',
+    'mail': os.environ.get('MAIL_ADDRESS', ''),  # 发送邮件的邮箱地址
+    'username': os.environ.get('MAIL_USERNAME', ''),
+    'password': os.environ.get('MAIL_PASSWORD', ''),
     'host': 'smtp.qq.com',
     'port': 465
 }
