@@ -237,7 +237,7 @@ print(validation_results)
 24、[pycparser](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/eliben/pycparser)：Pure Python Implemented C Parser.This is a pure Python-implemented C parser with no third-party dependencies. It can parse C code into an abstract syntax tree, enabling easy analysis and manipulation of C code using Python, and supports the full C99 standard and some C11 features.
 
 ### Rust
-25、[FaceWinUnlock-Tauri](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/zs1083339604/FaceWinUnlock-Tauri)：Open-Source Windows Face Recognition Unlock Tool.This is an enhanced Windows face recognition unlock tool developed based on the Tauri framework, which provides a Windows Hello-like face-unlocking experience for ordinary Windows computers without infrared cameras.
+25、[FaceWinUnlock-Tauri](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/FaceWinUnlock/FaceWinUnlock-Tauri)：Open-Source Windows Face Recognition Unlock Tool.This is an enhanced Windows face recognition unlock tool developed based on the Tauri framework, which provides a Windows Hello-like face-unlocking experience for ordinary Windows computers without infrared cameras.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/119/1126550681.png' style="max-width:80%; max-height=80%;"></img></p>
 

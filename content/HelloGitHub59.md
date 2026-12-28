@@ -263,7 +263,7 @@ def test_iana():
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img2/master/hellogithub/59/119637215.gif' style="max-width:80%; max-height=80%;"></img></p>
 
-25、[SQLite.swift](https://hellogithub.com/periodical/statistics/click?target=https://github.com/stephencelis/SQLite.swift)：纯 Swift 实现的轻量级 SQLite3 数据库框架。采用链式编程的写法，让数据库的管理变得优雅。代码容易理解，即使你不会 SQL 语句，也可以轻松查询数据库
+25、[SQLite.swift](https://hellogithub.com/periodical/statistics/click?target=https://github.com/jberkel/SQLite.swift)：纯 Swift 实现的轻量级 SQLite3 数据库框架。采用链式编程的写法，让数据库的管理变得优雅。代码容易理解，即使你不会 SQL 语句，也可以轻松查询数据库
 ```swift
 import SQLite
 

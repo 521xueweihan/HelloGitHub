@@ -254,7 +254,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 34、[guidance](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/guidance-ai/guidance)：Microsoft Open Sourced LLM Prompt Programming Language. This project is an open-source template language for writing prompts, developed by Microsoft, aimed at creating complex, reusable, and manageable prompts, supporting various large language models such as GPT-4 and LLaMa.
 
 ### Other
-35、[AnuPpuccin](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/AnubisNekhet/AnuPpuccin)：An Exquisite Obsidian Theme. This Obsidian theme supports a variety of color palettes, built-in mainstream color schemes, rainbow folders, custom backgrounds, and other features.
+35、[AnuPpuccin](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/AnuPpuccin/AnuPpuccin)：An Exquisite Obsidian Theme. This Obsidian theme supports a variety of color palettes, built-in mainstream color schemes, rainbow folders, custom backgrounds, and other features.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/91/568695736.png' style="max-width:80%; max-height=80%;"></img></p>
 

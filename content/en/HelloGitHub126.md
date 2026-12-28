@@ -14,7 +14,7 @@ Click the **「Table of Contents」** icon at the top-right corner to open the n
 > **The content of this issue is as follows**｜Updated on the **28th** of each month
 
 ### C
-1、[armorpaint](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/armory3d/armorpaint)：3D Model Texture Painting Tool.A 3D PBR texture painting tool that lets you drag in a model to start editing and preview changes in real time. It features a node editor and UV editing, supports model formats such as OBJ, FBX, Blend, and glTF, and is available on Windows, Linux, and macOS.
+1、[armory](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/armory3d/armory)：3D Model Texture Painting Tool.A 3D PBR texture painting tool that lets you drag in a model to start editing and preview changes in real time. It features a node editor and UV editing, supports model formats such as OBJ, FBX, Blend, and glTF, and is available on Windows, Linux, and macOS.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/126/81142732.jpg' style="max-width:80%; max-height=80%;"></img></p>
 

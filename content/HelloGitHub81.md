@@ -238,7 +238,7 @@ for i in range(10):
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/81/57929326.png' style="max-width:80%; max-height=80%;"></img></p>
 
-39、[FlutterDouBan](https://hellogithub.com/periodical/statistics/click?target=https://github.com/kaina404/FlutterDouBan)：一款用 Flutter 写的豆瓣客户端。该项目用 Flutter 还原了豆瓣客户端的首页、书影音、小组、市集及个人中心等功能。
+39、[FlutterDouban](https://hellogithub.com/periodical/statistics/click?target=https://github.com/kaina404/FlutterDouban)：一款用 Flutter 写的豆瓣客户端。该项目用 Flutter 还原了豆瓣客户端的首页、书影音、小组、市集及个人中心等功能。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/81/166813643.png' style="max-width:80%; max-height=80%;"></img></p>
 

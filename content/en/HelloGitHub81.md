@@ -231,7 +231,7 @@ for i in range(10):
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/81/57929326.png' style="max-width:80%; max-height=80%;"></img></p>
 
-39、[FlutterDouBan](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/kaina404/FlutterDouBan)：A Douban Client developed with Flutter. This project recreates Douban client features such as home, books, music, movies, discussion groups, marketplace, and personal center using Flutter.
+39、[FlutterDouban](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/kaina404/FlutterDouban)：A Douban Client developed with Flutter. This project recreates Douban client features such as home, books, music, movies, discussion groups, marketplace, and personal center using Flutter.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/81/166813643.png' style="max-width:80%; max-height=80%;"></img></p>
 

@@ -165,6 +165,8 @@
 
 37、[github-chinese](https://hellogithub.com/periodical/statistics/click?target=https://github.com/setube/github-chinese)：GitHub 界面汉化与增强插件。这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edge、Firefox 和 Safari 浏览器。
 
+<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img5/main/hellogithub/128/1433858477.jpg' style="max-width:80%; max-height=80%;"></img></p>
+
 38、[hop](https://hellogithub.com/periodical/statistics/click?target=https://github.com/Arjun-Ingole/hop)：无需 U 盘安装双系统。这是一款 Windows 下的双系统安装辅助工具，无需 U 盘即可在保留 Windows 的同时安装 Linux。它支持 Ubuntu、Linux Mint、Fedora 等发行版，可下载镜像、分配磁盘空间并配置启动项，重启后进入 Linux 安装程序，根据提示就能完成安装。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img5/main/hellogithub/128/1440160468.png' style="max-width:80%; max-height=80%;"></img></p>
@@ -184,7 +186,7 @@
 
 
 <p align="center">
-    <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub127.md">『上一期』</a> | <a href='https://github.com/521xueweihan/HelloGitHub/issues/899'>反馈和建议</a> | 『下一期』
+    <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub127.md">『上一期』</a> | <a href='https://github.com/521xueweihan/HelloGitHub/issues/899'>反馈和建议</a> | <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub129.md">『下一期』</a>
 </p>
 
 ---

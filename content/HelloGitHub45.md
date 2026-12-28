@@ -21,7 +21,7 @@
 > **以下为本期内容**｜每月 **28** 号更新
 
 ### C 项目
-1、[smartdns](https://hellogithub.com/periodical/statistics/click?target=https://github.com/pymumu/smartdns)：一个运行在本地的 DNS 服务器。能够提高网络访问速度等诸多妙用，架构图如下：
+1、[smartdns](https://hellogithub.com/periodical/statistics/click?target=https://github.com/smartdns/smartdns)：一个运行在本地的 DNS 服务器。能够提高网络访问速度等诸多妙用，架构图如下：
 
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img/master/hellogithub/45/130578889.png' style="max-width:80%; max-height=80%;"></img></p>

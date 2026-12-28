@@ -179,7 +179,7 @@ if num := v.Export().(int64); num != 4 {
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/107/689881351.gif' style="max-width:80%; max-height=80%;"></img></p>
 
-38、[hexo-theme-A4](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/HiNinoJay/hexo-theme-A4)：Parchment Style Hexo Blog Theme. This is a simple Hexo blog theme designed to be as minimalistic as an A4 sheet of paper, allowing readers to focus on reading and authors to concentrate on writing.Shared by [@nino](https://hellogithub.com/en/user/ePZoMD50CdrK7f1)
+38、[hexo-theme-A4](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/ninozen/hexo-theme-A4)：Parchment Style Hexo Blog Theme. This is a simple Hexo blog theme designed to be as minimalistic as an A4 sheet of paper, allowing readers to focus on reading and authors to concentrate on writing.Shared by [@nino](https://hellogithub.com/en/user/ePZoMD50CdrK7f1)
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/107/627803190.png' style="max-width:80%; max-height=80%;"></img></p>
 

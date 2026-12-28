@@ -158,6 +158,8 @@ Click the **「Table of Contents」** icon at the top-right corner to open the n
 
 37、[github-chinese](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/setube/github-chinese)：GitHub UI Localization and Enhancement Extension.This browser extension translates the GitHub interface into Chinese, with real-time translation as you navigate pages. It also supports download acceleration, search result filtering, image previews, and batch folder downloads, and works across Chrome, Edge, Firefox, and Safari.
 
+<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img5/main/hellogithub/128/1433858477.jpg' style="max-width:80%; max-height=80%;"></img></p>
+
 38、[hop](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/Arjun-Ingole/hop)：Install Dual Boot Without a USB Drive.This is a Windows dual-boot installation helper that lets you install Linux alongside Windows without a USB drive. It supports distributions such as Ubuntu, Linux Mint, and Fedora, and can download ISOs, allocate disk space, and configure boot entries. After rebooting, it launches the Linux installer, and you can complete the installation by following the prompts.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img5/main/hellogithub/128/1440160468.png' style="max-width:80%; max-height=80%;"></img></p>
@@ -177,7 +179,7 @@ Click the **「Table of Contents」** icon at the top-right corner to open the n
 
 
 <p align="center">
-    <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/en/HelloGitHub127.md">『Previous』</a> | <a href='https://github.com/521xueweihan/HelloGitHub/issues/899'>Feedback</a> | 『Next』
+    <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/en/HelloGitHub127.md">『Previous』</a> | <a href='https://github.com/521xueweihan/HelloGitHub/issues/899'>Feedback</a> | <a href="https://github.com/521xueweihan/HelloGitHub/blob/master/content/en/HelloGitHub129.md">『Next』</a>
 </p>
 
 ---

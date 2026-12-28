@@ -213,7 +213,7 @@ downloadFile(fileDataList, fileName, fileType) {
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/78/39682214.jpg' style="max-width:80%; max-height=80%;"></img></p>
 
 ### Python 项目
-27、[django-silk](https://hellogithub.com/periodical/statistics/click?target=https://github.com/jazzband/django-silk)：Django 的性能分析工具。它可以将 Django 服务的平均耗时、请求次数、查询 SQL、代码性能分析等信息展示到一个页面，开发者有了这些信息就能够更快地找到 Django 服务的性能瓶颈和响应慢的原因。
+27、[django-silk](https://hellogithub.com/periodical/statistics/click?target=https://github.com/django-commons/django-silk)：Django 的性能分析工具。它可以将 Django 服务的平均耗时、请求次数、查询 SQL、代码性能分析等信息展示到一个页面，开发者有了这些信息就能够更快地找到 Django 服务的性能瓶颈和响应慢的原因。
 ```shell
 # 安装
 pip install django-silk

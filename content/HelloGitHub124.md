@@ -162,17 +162,17 @@
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1184892122.png' style="max-width:80%; max-height=80%;"></img></p>
 
-36、[flutter_server_box](https://hellogithub.com/periodical/statistics/click?target=https://github.com/lollipopkit/flutter_server_box)：手机上的服务器管理工具。这是一款用 Flutter 开发的服务器监控与管理工具，支持 iOS、macOS、Android、Linux 和 Windows。它提供 CPU、传感器、GPU 状态图表，以及 SSH 终端、SFTP、Docker、进程、Systemd 管理等功能。来自 [@KongQi](https://hellogithub.com/user/GV09yecJCxj8nUw) 的分享
-
-<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/405856817.png' style="max-width:80%; max-height=80%;"></img></p>
-
-37、[gitfut](https://hellogithub.com/periodical/statistics/click?target=https://github.com/Younesfdj/gitfut)：把 GitHub 数据做成球星卡。这是一款将 GitHub 个人数据生成足球球星卡的 Web 应用，可根据提交、Star、PR、关注者、语言等数据换算成球员能力值。
+36、[gitfut](https://hellogithub.com/periodical/statistics/click?target=https://github.com/Younesfdj/gitfut)：把 GitHub 数据做成球星卡。这是一款将 GitHub 个人数据生成足球球星卡的 Web 应用，可根据提交、Star、PR、关注者、语言等数据换算成球员能力值。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1278629344.png' style="max-width:80%; max-height=80%;"></img></p>
 
-38、[local-llm](https://hellogithub.com/periodical/statistics/click?target=https://github.com/jamesob/local-llm)：本地运行 SOTA 大模型实录。该项目是作者整理的本地运行前沿开源大模型实践指南，记录了从 2k 到 40k 美元的硬件方案，内容涵盖硬件清单、BIOS 调优、Docker 配置等。
+37、[local-llm](https://hellogithub.com/periodical/statistics/click?target=https://github.com/jamesob/local-llm)：本地运行 SOTA 大模型实录。该项目是作者整理的本地运行前沿开源大模型实践指南，记录了从 2k 到 40k 美元的硬件方案，内容涵盖硬件清单、BIOS 调优、Docker 配置等。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1288292418.png' style="max-width:80%; max-height=80%;"></img></p>
+
+38、[ServerBox](https://hellogithub.com/periodical/statistics/click?target=https://github.com/lollipopkit/ServerBox)：手机上的服务器管理工具。这是一款用 Flutter 开发的服务器监控与管理工具，支持 iOS、macOS、Android、Linux 和 Windows。它提供 CPU、传感器、GPU 状态图表，以及 SSH 终端、SFTP、Docker、进程、Systemd 管理等功能。来自 [@KongQi](https://hellogithub.com/user/GV09yecJCxj8nUw) 的分享
+
+<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/405856817.png' style="max-width:80%; max-height=80%;"></img></p>
 
 ### 开源书籍
 39、[ai-agent-book](https://hellogithub.com/periodical/statistics/click?target=https://github.com/bojieli/ai-agent-book)：《深入理解 AI Agent：设计原理与工程实践》。这是一本讲解 AI Agent 的开源中文书籍，围绕「Agent = LLM + 上下文 + 工具」展开，共 10 章。内容从原理讲到生产实践，涵盖上下文工程、用户记忆与知识库、MCP 协议、Coding Agent 等，并配有 92 个实验项目和 7 种语言版本。

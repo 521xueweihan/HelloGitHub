@@ -47,7 +47,7 @@
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img/master/hellogithub/21/28638448.gif' style="max-width:80%; max-height=80%;"></img></p>
 
-5、[blade](https://hellogithub.com/periodical/statistics/click?target=https://github.com/lets-blade/blade)：轻量级、高效、简洁优雅的 Java Web 框架，致力于为个人开发者更快捷地开发 Web 应用提供便利。详尽的[中文文档](https://github.com/lets-blade/blade/blob/master/README_CN.md)及[入门视频](https://www.bilibili.com/video/av15572599/)。示例代码：
+5、[blade](https://hellogithub.com/periodical/statistics/click?target=https://github.com/bladejava/blade)：轻量级、高效、简洁优雅的 Java Web 框架，致力于为个人开发者更快捷地开发 Web 应用提供便利。详尽的[中文文档](https://github.com/lets-blade/blade/blob/master/README_CN.md)及[入门视频](https://www.bilibili.com/video/av15572599/)。示例代码：
 ```java
 public static void main(String[] args) {
     Blade.me().get("/", (req, res) -> {

@@ -21,7 +21,7 @@
 > **以下为本期内容**｜每月 **28** 号更新
 
 ### C 项目
-1、[armorpaint](https://hellogithub.com/periodical/statistics/click?target=https://github.com/armory3d/armorpaint)：3D 模型纹理绘制工具。这是一款 3D PBR 纹理绘制工具，直接拖入模型即可开始编辑并实时预览。它提供节点编辑器和 UV 编辑，支持 OBJ、FBX、Blend、glTF 等模型格式，适用于 Windows、Linux 和 macOS 等平台。
+1、[armory](https://hellogithub.com/periodical/statistics/click?target=https://github.com/armory3d/armory)：3D 模型纹理绘制工具。这是一款 3D PBR 纹理绘制工具，直接拖入模型即可开始编辑并实时预览。它提供节点编辑器和 UV 编辑，支持 OBJ、FBX、Blend、glTF 等模型格式，适用于 Windows、Linux 和 macOS 等平台。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/126/81142732.jpg' style="max-width:80%; max-height=80%;"></img></p>
 

@@ -230,7 +230,7 @@ const { height, lineCount } = layout(prepared, 320, 20) // pure arithmetic. No D
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/121/1092047360.png' style="max-width:80%; max-height=80%;"></img></p>
 
-40、[maths-cs-ai-compendium](https://hellogithub.com/periodical/statistics/click?target=https://github.com/HenryNdubuaku/maths-cs-ai-compendium)：从数学到 AI 的开源自学手册。这是一本涵盖数学、计算机科学与人工智能的开源电子书，不堆砌公式，注重实际应用，配有 MCP 可作为 AI 助手的知识库使用。
+40、[intelligent-systems-compendium](https://hellogithub.com/periodical/statistics/click?target=https://github.com/HenryNdubuaku/intelligent-systems-compendium)：从数学到 AI 的开源自学手册。这是一本涵盖数学、计算机科学与人工智能的开源电子书，不堆砌公式，注重实际应用，配有 MCP 可作为 AI 助手的知识库使用。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/121/1149023093.jpg' style="max-width:80%; max-height=80%;"></img></p>
 

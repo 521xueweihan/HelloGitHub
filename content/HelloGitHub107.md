@@ -186,7 +186,7 @@ if num := v.Export().(int64); num != 4 {
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/107/689881351.gif' style="max-width:80%; max-height=80%;"></img></p>
 
-38、[hexo-theme-A4](https://hellogithub.com/periodical/statistics/click?target=https://github.com/HiNinoJay/hexo-theme-A4)：纸张质感的 Hexo 博客主题。这是一个简洁的 Hexo 博客主题，设计简约就像一张 A4 纸，让读者专注于阅读，作者专注于写作。来自 [@nino](https://hellogithub.com/user/ePZoMD50CdrK7f1) 的分享
+38、[hexo-theme-A4](https://hellogithub.com/periodical/statistics/click?target=https://github.com/ninozen/hexo-theme-A4)：纸张质感的 Hexo 博客主题。这是一个简洁的 Hexo 博客主题，设计简约就像一张 A4 纸，让读者专注于阅读，作者专注于写作。来自 [@nino](https://hellogithub.com/user/ePZoMD50CdrK7f1) 的分享
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/107/627803190.png' style="max-width:80%; max-height=80%;"></img></p>
 

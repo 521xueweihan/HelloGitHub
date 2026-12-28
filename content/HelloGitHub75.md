@@ -266,7 +266,7 @@ L:   1 | P:  27 | L001 | Unnecessary trailing whitespace.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/75/448941447.png' style="max-width:80%; max-height=80%;"></img></p>
 
-32、[SwiftFormat](https://hellogithub.com/periodical/statistics/click?target=https://github.com/nicklockwood/SwiftFormat)：用于格式化 Swift 代码的工具。当多人合作开发项目的时候，一致的代码风格就变得至关重要。该项目可以自动统一 Swift 代码风格，支持多种编辑器和命令行方式调用，适用于 macOS 和 Linux，让 Swift 代码风格统一变得十分简单和方便。
+32、[SwiftFormat](https://hellogithub.com/periodical/statistics/click?target=https://github.com/swiftformat/SwiftFormat)：用于格式化 Swift 代码的工具。当多人合作开发项目的时候，一致的代码风格就变得至关重要。该项目可以自动统一 Swift 代码风格，支持多种编辑器和命令行方式调用，适用于 macOS 和 Linux，让 Swift 代码风格统一变得十分简单和方便。
 ```shell
 # macOS
 $ brew install swiftformat

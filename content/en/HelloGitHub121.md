@@ -223,7 +223,7 @@ const { height, lineCount } = layout(prepared, 320, 20) // pure arithmetic. No D
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/121/1092047360.png' style="max-width:80%; max-height=80%;"></img></p>
 
-40、[maths-cs-ai-compendium](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/HenryNdubuaku/maths-cs-ai-compendium)：Open-Source Self-Study Handbook from Mathematics to AI.This is an open-source e-book covering mathematics, computer science, and artificial intelligence. It avoids overloading with formulas, focuses on practical applications, and is equipped with an MCP as a knowledge base for AI assistants.
+40、[intelligent-systems-compendium](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/HenryNdubuaku/intelligent-systems-compendium)：Open-Source Self-Study Handbook from Mathematics to AI.This is an open-source e-book covering mathematics, computer science, and artificial intelligence. It avoids overloading with formulas, focuses on practical applications, and is equipped with an MCP as a knowledge base for AI assistants.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/121/1149023093.jpg' style="max-width:80%; max-height=80%;"></img></p>
 

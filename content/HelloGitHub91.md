@@ -261,7 +261,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 34、[guidance](https://hellogithub.com/periodical/statistics/click?target=https://github.com/guidance-ai/guidance)：微软开源的 LLM 提示编程语言。该项目是微软开源的编写 prompt 的模版语言，用于编写复杂、可复用、易于管理的 prompt，支持 GPT-4、LLaMa 等多种大语言模型。
 
 ### 其它
-35、[AnuPpuccin](https://hellogithub.com/periodical/statistics/click?target=https://github.com/AnubisNekhet/AnuPpuccin)：一款精美的 Obsidian 主题。这款 Obsidian 主题支持各种调色板、内置主流配色方案、彩虹文件夹、自定义背景等功能。
+35、[AnuPpuccin](https://hellogithub.com/periodical/statistics/click?target=https://github.com/AnuPpuccin/AnuPpuccin)：一款精美的 Obsidian 主题。这款 Obsidian 主题支持各种调色板、内置主流配色方案、彩虹文件夹、自定义背景等功能。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/91/568695736.png' style="max-width:80%; max-height=80%;"></img></p>
 

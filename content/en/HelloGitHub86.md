@@ -27,7 +27,7 @@ Click the **「Table of Contents」** icon at the top-right corner to open the n
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/86/13589461.png' style="max-width:80%; max-height=80%;"></img></p>
 
-4、[SophiApp](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/Sophia-Community/SophiApp)：A Powerful Windows Tweaking Tool. This is an adjuster used for fine-tuning Windows 10 and Windows 11 configurations. It features a modern interface and, ensuring system stability, offers over 130 adjustment options.
+4、[SophiApp-for-Windows](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/farag2/SophiApp-for-Windows)：A Powerful Windows Tweaking Tool. This is an adjuster used for fine-tuning Windows 10 and Windows 11 configurations. It features a modern interface and, ensuring system stability, offers over 130 adjustment options.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/86/350426188.jpg' style="max-width:80%; max-height=80%;"></img></p>
 

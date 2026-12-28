@@ -244,7 +244,7 @@ print(validation_results)
 24、[pycparser](https://hellogithub.com/periodical/statistics/click?target=https://github.com/eliben/pycparser)：纯 Python 实现的 C 语言解析器。这是一个纯 Python 实现、无第三方依赖的 C 语言解析器，可将 C 代码解析为抽象语法树，从而实现用 Python 轻松分析与操作 C 语言代码，支持完整的 C99 标准和部分 C11 特性。
 
 ### Rust 项目
-25、[FaceWinUnlock-Tauri](https://hellogithub.com/periodical/statistics/click?target=https://github.com/zs1083339604/FaceWinUnlock-Tauri)：开源的 Windows 人脸识别解锁工具。这是一款基于 Tauri 框架开发的 Windows 面容识别解锁增强工具，为没有红外摄像头的普通 Windows 电脑提供类似 Windows Hello 的刷脸解锁体验。
+25、[FaceWinUnlock-Tauri](https://hellogithub.com/periodical/statistics/click?target=https://github.com/FaceWinUnlock/FaceWinUnlock-Tauri)：开源的 Windows 人脸识别解锁工具。这是一款基于 Tauri 框架开发的 Windows 面容识别解锁增强工具，为没有红外摄像头的普通 Windows 电脑提供类似 Windows Hello 的刷脸解锁体验。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/119/1126550681.png' style="max-width:80%; max-height=80%;"></img></p>
 

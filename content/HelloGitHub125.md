@@ -49,7 +49,7 @@
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/125/505401707.png' style="max-width:80%; max-height=80%;"></img></p>
 
 ### Go 项目
-7、[casos](https://hellogithub.com/periodical/statistics/click?target=https://github.com/casosorg/casos)：开箱即用的云操作系统。该项目是基于 Kubernetes 构建的云操作系统，将 API Server、Controller Manager 和 Scheduler 集成到单个可执行文件。无需搭建集群和编写 YAML，即可拥有一个带 Web 管理界面和应用商店的云操作系统。
+7、[casvisor](https://hellogithub.com/periodical/statistics/click?target=https://github.com/casvisor/casvisor)：开箱即用的云操作系统。该项目是基于 Kubernetes 构建的云操作系统，将 API Server、Controller Manager 和 Scheduler 集成到单个可执行文件。无需搭建集群和编写 YAML，即可拥有一个带 Web 管理界面和应用商店的云操作系统。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/125/96276325.png' style="max-width:80%; max-height=80%;"></img></p>
 
@@ -142,7 +142,7 @@
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/125/1308919753.png' style="max-width:80%; max-height=80%;"></img></p>
 
-30、[MacPacker](https://hellogithub.com/periodical/statistics/click?target=https://github.com/sarensw/MacPacker)：免费的 macOS 压缩包管理器。这是一款免费开源的 macOS 压缩包管理工具，无需解压即可像浏览文件夹一样查看内容、直接拖出所需文件，支持 40 多种压缩包和磁盘镜像格式。来自 [@Stephan Arenswa](https://hellogithub.com/user/sC6o4RWyuJfhk1B) 的分享
+30、[MacPacker](https://hellogithub.com/periodical/statistics/click?target=https://github.com/MacPacker/MacPacker)：免费的 macOS 压缩包管理器。这是一款免费开源的 macOS 压缩包管理工具，无需解压即可像浏览文件夹一样查看内容、直接拖出所需文件，支持 40 多种压缩包和磁盘镜像格式。来自 [@Stephan Arenswa](https://hellogithub.com/user/sC6o4RWyuJfhk1B) 的分享
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/125/694254191.gif' style="max-width:80%; max-height=80%;"></img></p>
 

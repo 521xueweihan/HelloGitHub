@@ -155,17 +155,17 @@ Click the **「Table of Contents」** icon at the top-right corner to open the n
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1184892122.png' style="max-width:80%; max-height=80%;"></img></p>
 
-36、[flutter_server_box](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/lollipopkit/flutter_server_box)：Server Management Tool for Mobile.This is a server monitoring and management tool developed with Flutter, supporting iOS, macOS, Android, Linux, and Windows. It offers CPU, sensor, and GPU status charts, as well as features like SSH terminal, SFTP, Docker, process, and Systemd management.Shared by [@KongQi](https://hellogithub.com/en/user/GV09yecJCxj8nUw)
-
-<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/405856817.png' style="max-width:80%; max-height=80%;"></img></p>
-
-37、[gitfut](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/Younesfdj/gitfut)：Turning GitHub Data into Soccer Cards.This is a web application that generates soccer player cards using GitHub personal data, where player attributes are calculated based on commits, stars, pull requests, followers, programming languages, and other data.
+36、[gitfut](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/Younesfdj/gitfut)：Turning GitHub Data into Soccer Cards.This is a web application that generates soccer player cards using GitHub personal data, where player attributes are calculated based on commits, stars, pull requests, followers, programming languages, and other data.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1278629344.png' style="max-width:80%; max-height=80%;"></img></p>
 
-38、[local-llm](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/jamesob/local-llm)：Running Locally with State-of-the-Art Large Models: A Practical Record.This project is a practical guide compiled by the author for running cutting-edge open-source large models locally, documenting hardware solutions ranging from $2,000 to $40,000, and covering hardware lists, BIOS tuning, Docker configuration, etc.
+37、[local-llm](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/jamesob/local-llm)：Running Locally with State-of-the-Art Large Models: A Practical Record.This project is a practical guide compiled by the author for running cutting-edge open-source large models locally, documenting hardware solutions ranging from $2,000 to $40,000, and covering hardware lists, BIOS tuning, Docker configuration, etc.
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/1288292418.png' style="max-width:80%; max-height=80%;"></img></p>
+
+38、[ServerBox](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/lollipopkit/ServerBox)：Server Management Tool for Mobile.This is a server monitoring and management tool developed with Flutter, supporting iOS, macOS, Android, Linux, and Windows. It offers CPU, sensor, and GPU status charts, as well as features like SSH terminal, SFTP, Docker, process, and Systemd management.Shared by [@KongQi](https://hellogithub.com/en/user/GV09yecJCxj8nUw)
+
+<p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img4/master/hellogithub/124/405856817.png' style="max-width:80%; max-height=80%;"></img></p>
 
 ### Book
 39、[ai-agent-book](https://hellogithub.com/en/periodical/statistics/click?target=https://github.com/bojieli/ai-agent-book)：In-Depth Understanding of AI Agents: Design Principles and Engineering Practices.This is an open-source Chinese book that delves into AI Agents, focusing on the formula 'Agent = LLM + Context + Tools'. It consists of 10 chapters, covering principles to production practices, including context engineering, user memory and knowledge base, MCP protocol, Coding Agent, etc., and comes with 92 experimental projects and 7 language versions.

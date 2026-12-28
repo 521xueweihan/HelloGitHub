@@ -34,7 +34,7 @@
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/86/13589461.png' style="max-width:80%; max-height=80%;"></img></p>
 
-4、[SophiApp](https://hellogithub.com/periodical/statistics/click?target=https://github.com/Sophia-Community/SophiApp)：一款强大的 Windows 微调工具。这是一个用于微调 Windows 10 和 Windows 11 配置的调整器。它拥有现代化的操作界面，在保证系统稳定的前提下，提供了超过 130 种的调整选项。
+4、[SophiApp-for-Windows](https://hellogithub.com/periodical/statistics/click?target=https://github.com/farag2/SophiApp-for-Windows)：一款强大的 Windows 微调工具。这是一个用于微调 Windows 10 和 Windows 11 配置的调整器。它拥有现代化的操作界面，在保证系统稳定的前提下，提供了超过 130 种的调整选项。
 
 <p align="center"><img src='https://raw.githubusercontent.com/521xueweihan/img3/master/hellogithub/86/350426188.jpg' style="max-width:80%; max-height=80%;"></img></p>
 
